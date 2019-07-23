@@ -68,3 +68,5 @@ Random thoughts
 - Getting furances up to the right temp will be important. Different materials will produce flames of different temps.
 - Addatives allow for the mixing of more different materials.
 - When generating a new system you can have different numbers of elements
+- Should allows be able to be mixed? 
+- How many base metals should be combinable into an alloy?
